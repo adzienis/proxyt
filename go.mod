@@ -2,7 +2,7 @@ module github.com/jaxxstorm/proxyt
 
 go 1.24.2
 
-toolchain go1.25.6
+toolchain go1.26.1
 
 require (
 	github.com/charmbracelet/fang v0.4.4
